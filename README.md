@@ -35,7 +35,7 @@ Fırat Üniversitesi'nde Yazılım Mühendisliği öğrencisiyim. C# masaüstü 
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifzehraunal&layout=compact&theme=tokyonight&hide_border=true" alt="En çok kullanılan diller" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifzehraunal&layout=compact&hide=batchfile,powershell&theme=tokyonight&hide_border=true" alt="En çok kullanılan diller" />
 </p>
 
 ### 🐍 Katkı Yılanı

@@ -45,5 +45,4 @@ Fırat Üniversitesi'nde Yazılım Mühendisliği öğrencisiyim. C# masaüstü 
 ### İletişim
 
 [![E-posta](https://img.shields.io/badge/E--posta-elifzehraunal0%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:elifzehraunal0@gmail.com)
-[![YouTube](https://img.shields.io/badge/YouTube-@eliifzehraunal-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@eliifzehraunal)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Elif%20Zehra%20%C3%9Cnal-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elif-zehra-%C3%BCnal-7b678530a/)

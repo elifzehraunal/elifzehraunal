@@ -4,7 +4,6 @@ Fırat Üniversitesi'nde Yazılım Mühendisliği öğrencisiyim. C# masaüstü 
 
 - 🔭 Şu an **OpenChef**'in terminal arayüzü (chat TUI, `/settings`) üzerinde çalışıyorum ve gerçek terminalde test turları yapıyorum.
 - 🎮 **Ulukayın** adlı Unity metroidvania oyununda bölüm tasarımı ve playtest benim sorumluluğumda.
-- 📺 Projelerimin videolarını [YouTube kanalımda](https://www.youtube.com/@eliifzehraunal) paylaşıyorum.
 - 🌍 Elazığ, Türkiye
 
 ### Öne çıkan projeler
